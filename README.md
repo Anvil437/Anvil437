@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey folks, I'm Anvil437
 
-<!--
-**Anvil437/Anvil437** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · Haskell
 
-Here are some ideas to get you started:
+I'm a software developer. Code and coffee. Writing from Durban.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- 🧪 Exploring CSS
+- 📚 Learning Bash and C
+- 🔨 Building a data pipeline
+
+## Away from the keyboard
+
+- Into astronomy and language learning
+- Trying to keep the plants alive
